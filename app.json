@@ -8,7 +8,10 @@
     "scheme": "standup",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "bundleIdentifier": "com.aidanpalmer.standup"
+      "bundleIdentifier": "com.aidanpalmer.standup",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "package": "com.aidanpalmer.standup"
@@ -31,6 +34,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1e19a3d8-0c1b-4560-838b-8b1cd7d5eb86"
+      }
+    },
+    "owner": "apalmm"
   }
 }
